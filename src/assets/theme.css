@@ -1,0 +1,27 @@
+/* Importando fontes */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto:wght@400;500&display=swap');
+
+:root {
+  --verde: #009739;
+  --amarelo: #FFCC29;
+  --azul: #002776;
+  --branco: #FFF;
+  --preto: #000;
+}
+
+/* Configuração global */
+html, body {
+  height: 100%;
+}
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: var(--branco);
+  color: var(--azul);
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+  color: var(--verde);
+  font-weight: 600;
+}
